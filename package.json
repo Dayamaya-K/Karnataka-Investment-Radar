@@ -1,0 +1,12 @@
+{
+  "name": "karnataka-investment-radar",
+  "version": "1.0.0",
+  "description": "Karnataka Investment Radar - Real-time map fetching investment news",
+  "main": "api/news.js",
+  "scripts": {
+    "start": "node api/news.js"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}
